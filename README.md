@@ -5,23 +5,23 @@
 
 ## 技術構成
 - @eslint/js@10.0.1
-- @tailwindcss/vite@4.3.3
-- @types/node@25.9.9
+- @tailwindcss/vite@4.3.5
+- @types/node@26.6.12
 - @types/react-dom@19.3.0
-- @types/react@19.3.0
-- @vitejs/plugin-react@6.1.2
+- @types/react@19.3.4
+- @vitejs/plugin-react@6.4.0
 - eslint-plugin-react-hooks@7.1.1
-- eslint-plugin-react-refresh@0.5.7
-- eslint@10.14.0
-- globals@17.13.0
+- eslint-plugin-react-refresh@0.5.8
+- eslint@10.17.0
+- globals@17.15.1
 - react-dom@19.3.1
 - react-markdown@10.1.0
 - react@19.3.1
-- tailwindcss@4.3.3
-- typescript-eslint@8.72.1
+- tailwindcss@4.3.5
+- typescript-eslint@8.77.0
 - typescript@6.0.3
-- vite@8.3.5
-- zustand@5.0.16
+- vite@8.4.6
+- zustand@5.1.1
 
 ## 必要ファイル
 - `.env`
